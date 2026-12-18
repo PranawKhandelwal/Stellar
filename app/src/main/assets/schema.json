@@ -1,0 +1,501 @@
+{
+ "appearance": {
+  "clock": true,
+  "tasks": true,
+  "events": true,
+  "hour24": true,
+  "seconds": true,
+  "meridiem": true,
+  "font": [
+   "Sans",
+   "Mono",
+   "Serif"
+  ],
+  "clockScale": [
+   100,
+   50,
+   120
+  ],
+  "date": "EEEE, d MMMM yyyy",
+  "ink": "#FFFFFF",
+  "clockColor": "#FFFFFF",
+  "card": "#151619",
+  "opacity": [
+   85,
+   0,
+   100
+  ],
+  "border": true,
+  "radius": [
+   18,
+   0,
+   50
+  ],
+  "spacing": [
+   16,
+   4,
+   32
+  ],
+  "leftWidth": [
+   50,
+   35,
+   65
+  ],
+  "clockHeight": [
+   50,
+   30,
+   70
+  ],
+  "stars": true,
+  "density": [
+   140,
+   1,
+   500
+  ],
+  "size": [
+   10,
+   2,
+   28
+  ],
+  "brightness": [
+   65,
+   1,
+   100
+  ],
+  "speed": [
+   10,
+   1,
+   40
+  ],
+  "completed": true,
+  "progress": true,
+  "nearest": false,
+  "motion": true,
+  "minSize": [
+   3,
+   1,
+   28
+  ],
+  "shooting": true,
+  "meteorSeconds": [
+   60,
+   5,
+   600
+  ],
+  "meteorSpeed": [
+   10,
+   1,
+   50
+  ],
+  "trailLength": [
+   18,
+   3,
+   60
+  ],
+  "trailOpacity": [
+   48,
+   1,
+   100
+  ]
+ },
+ "display": {
+  "screenPercent": [
+   75,
+   1,
+   100
+  ],
+  "alwaysOn": true,
+  "night": true,
+  "nightStart": "22:00",
+  "nightEnd": "06:00",
+  "nightPercent": [
+   12,
+   1,
+   100
+  ],
+  "blackout": false,
+  "offStart": "00:00",
+  "offEnd": "05:00",
+  "flip": true,
+  "flipMs": [
+   420,
+   100,
+   900
+  ],
+  "shiftDp": [
+   3,
+   0,
+   8
+  ],
+  "pageSeconds": [
+   15,
+   5,
+   180
+  ],
+  "cards": [
+   4,
+   1,
+   6
+  ],
+  "warnings": true,
+  "protection": true,
+  "shiftMinutes": [
+   2,
+   1,
+   90
+  ],
+  "idleMinutes": [
+   0,
+   0,
+   240
+  ],
+  "idlePercent": [
+   10,
+   1,
+   100
+  ],
+  "saverMinutes": [
+   0,
+   0,
+   240
+  ],
+  "solar": false,
+  "nightInk": "#dfb495",
+  "nightMotion": false,
+  "autoProfiles": false,
+  "dayProfile": [
+   1,
+   1,
+   999999
+  ],
+  "nightProfile": [
+   4,
+   1,
+   999999
+  ],
+  "overrideMinutes": [
+   60,
+   1,
+   1440
+  ]
+ },
+ "system": {
+  "port": [
+   8080,
+   1024,
+   65535
+  ],
+  "mdns": false,
+  "zone": "Device",
+  "backupHours": [
+   24,
+   0,
+   720
+  ],
+  "retention": [
+   7,
+   1,
+   30
+  ]
+ },
+ "events": {
+  "title": "",
+  "target": "",
+  "repeat": [
+   "None",
+   "Daily",
+   "Weekly",
+   "Monthly",
+   "Yearly"
+  ],
+  "expiry": [
+   "Keep",
+   "Hide",
+   "Archive",
+   "Advance"
+  ],
+  "message": "Today is the day!",
+  "icon": "",
+  "detail": true,
+  "showDate": true,
+  "bar": false,
+  "pinned": false,
+  "visible": true,
+  "custom": false,
+  "color": "#191B22",
+  "scale": [
+   100,
+   60,
+   125
+  ],
+  "alert": false
+ },
+ "tasks": {
+  "title": "",
+  "done": false,
+  "priority": [
+   "Normal",
+   "High",
+   "Low"
+  ],
+  "deadline": "",
+  "repeat": [
+   "None",
+   "Daily",
+   "Weekly",
+   "Monthly"
+  ],
+  "reset": "",
+  "alert": false,
+  "interval": [
+   1,
+   1,
+   365
+  ],
+  "weekdays": ""
+ },
+ "profiles": {
+  "id": [
+   1,
+   1,
+   999999
+  ],
+  "title": "Standard",
+  "ink": "#FFFFFF",
+  "light": [
+   0,
+   0,
+   100
+  ],
+  "motion": true,
+  "starPercent": [
+   100,
+   0,
+   100
+  ],
+  "inherit": true
+ },
+ "widgets": {
+  "id": [
+   1,
+   1,
+   2147483646
+  ],
+  "profile": [
+   1,
+   1,
+   999999
+  ],
+  "type": [
+   "Clock",
+   "Date",
+   "Event",
+   "Tasks",
+   "Calendar",
+   "Weather",
+   "Habits",
+   "Focus",
+   "Stopwatch",
+   "Battery",
+   "Temperature",
+   "Text",
+   "Countdown"
+  ],
+  "x": [
+   0,
+   0,
+   99
+  ],
+  "y": [
+   0,
+   0,
+   99
+  ],
+  "w": [
+   24,
+   4,
+   100
+  ],
+  "h": [
+   20,
+   4,
+   100
+  ],
+  "visible": true,
+  "locked": false,
+  "atNight": true,
+  "font": [
+   "Default",
+   "Sans",
+   "Serif",
+   "Mono"
+  ],
+  "scale": [
+   100,
+   40,
+   250
+  ],
+  "inherit": true,
+  "ink": "#FFFFFF",
+  "background": "#101114",
+  "opacity": [
+   80,
+   0,
+   100
+  ],
+  "borderColor": "#303136",
+  "thickness": [
+   1,
+   0,
+   6
+  ],
+  "radius": [
+   14,
+   0,
+   60
+  ],
+  "padding": [
+   6,
+   0,
+   36
+  ],
+  "text": "",
+  "slot": [
+   1,
+   1,
+   100
+  ],
+  "indicators": true,
+  "sunday": false,
+  "compact": false
+ },
+ "weather": {
+  "enabled": false,
+  "latitude": "",
+  "longitude": "",
+  "units": [
+   "C",
+   "F"
+  ],
+  "refreshMinutes": [
+   30,
+   10,
+   360
+  ],
+  "humidity": false,
+  "wind": false,
+  "sun": false,
+  "updated": false
+ },
+ "monitor": {
+  "lowBattery": [
+   15,
+   0,
+   100
+  ],
+  "highC": [
+   44,
+   20,
+   90
+  ],
+  "lowStorageMB": [
+   500,
+   0,
+   50000
+  ],
+  "unplugged": false,
+  "offline": false,
+  "voltage": false
+ },
+ "study": {
+  "subject": "Focus",
+  "focus": [
+   25,
+   1,
+   240
+  ],
+  "shortBreak": [
+   5,
+   1,
+   120
+  ],
+  "longBreak": [
+   15,
+   1,
+   180
+  ],
+  "cycles": [
+   4,
+   1,
+   20
+  ],
+  "custom": [
+   10,
+   1,
+   1440
+  ],
+  "auto": false,
+  "sound": true
+ },
+ "habits": {
+  "title": "",
+  "icon": ""
+ },
+ "alarms": {
+  "title": "",
+  "body": "",
+  "target": "",
+  "repeat": [
+   "None",
+   "Daily",
+   "Weekly",
+   "Monthly",
+   "Yearly"
+  ],
+  "enabled": true,
+  "tone": [
+   "Bell",
+   "Beep",
+   "Silent"
+  ],
+  "volume": [
+   65,
+   0,
+   100
+  ],
+  "snooze": [
+   5,
+   1,
+   120
+  ]
+ },
+ "message": {
+  "body": "",
+  "mode": [
+   "Banner",
+   "Overlay",
+   "Full screen"
+  ],
+  "seconds": [
+   15,
+   1,
+   86400
+  ],
+  "scale": [
+   24,
+   10,
+   96
+  ],
+  "ink": "#FFFFFF",
+  "tone": [
+   "Silent",
+   "Bell",
+   "Beep"
+  ],
+  "volume": [
+   60,
+   0,
+   100
+  ]
+ }
+}

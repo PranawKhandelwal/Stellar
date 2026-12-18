@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Stellar · Tablet dashboard</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/admin.js"></script><script defer src="/studio.js"></script>
+</head><body>
+<svg class="symbols" aria-hidden="true"><symbol id="mark" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0Q21 18 40 20Q21 22 20 40Q18 22 0 20Q18 18 20 0"/><ellipse cx="20" cy="20" rx="21" ry="7" transform="rotate(-42 20 20)" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol></svg>
+<header><button id="menu" aria-label="Toggle navigation" aria-expanded="true">☰</button>
+<a href="#overview" class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>Stellar</a>
+<div id="connection"><span id="status" role="status">Connecting…</span><time id="clock"></time></div></header>
+<form id="login" hidden><svg class="logo" aria-hidden="true"><use href="#mark"/></svg><h1>Open Stellar</h1><p id="route"></p>
+<label for="pass">Tablet password</label><input id="pass" required type="password" autocomplete="current-password" placeholder="Enter your password"><button class="primary">Sign in</button></form>
+<main hidden><nav aria-label="Administration"></nav><button id="scrim" aria-label="Close navigation"></button><section id="page" tabindex="-1"></section></main>
+<dialog id="editDialog" aria-labelledby="editTitle"><form id="editor"><h2 id="editTitle"></h2><div id="fields" class="fields"></div><footer><button type="button" id="cancel">Cancel</button><button class="primary">Save changes</button></footer></form></dialog>
+<output hidden role="status"></output>
+<dialog id="chooseEvent" aria-labelledby="chooseTitle"><form id="chooseForm">
+<h2 id="chooseTitle">Which event should this widget show?</h2>
+<p id="choiceHelp"></p><div id="choices"></div>
+<footer><button type="button" id="cancelEvent">Cancel</button><button class="primary" id="placeEvent" disabled>Add countdown</button></footer>
+</form></dialog><dialog id="erase" aria-labelledby="eraseTitle"><form id="eraseForm"><h2 id="eraseTitle">Erase everything on Stellar?</h2><p>This cannot be undone. Download a copy from Backups first if you want to keep your data.</p><label>Current password<input id="erasePassword" required type="password" autocomplete="current-password"></label><footer><button type="button" id="eraseCancel">Cancel</button><button class="danger">Erase all data</button></footer></form></dialog></body></html>
