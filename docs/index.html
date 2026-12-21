@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stellar — A wall dashboard for Android tablets</title>
+<meta name="description" content="Give an Android tablet a second life as a wall clock, calendar and focus dashboard. Set it up from your browser.">
+<link rel="icon" href="assets/star.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<header><a class="brand" href="#top"><img src="assets/star.svg" alt="" width="35" height="35">Stellar</a>
+<nav id="menu" aria-label="Main"><a href="#preview">Preview</a><a href="#features">Features</a><a href="#inside">How it works</a><a href="#setup">Get started</a></nav>
+<a class="git" href="https://github.com/PranawKhandelwal/Stellar">GitHub ↗</a><button id="toggle" aria-controls="menu" aria-expanded="false">Menu</button></header>
+<main>
+<section class="hero">
+<svg class="orbit" viewBox="0 0 1440 640" aria-hidden="true" fill="none" stroke="currentColor">
+<ellipse cx="720" cy="340" rx="820" ry="217" transform="rotate(-13 720 340)"/>
+<ellipse cx="720" cy="340" rx="835" ry="228" transform="rotate(10 720 340)"/>
+<circle cx="163" cy="309" r="6" fill="currentColor"/><circle cx="1260" cy="393" r="5" fill="currentColor"/>
+</svg>
+<img class="spark left" src="assets/star.svg" alt=""><img class="spark right" src="assets/star.svg" alt="">
+<div class="kicker"><i></i> Stellar 2.4 · Android 9+</div>
+<h1>Your day,<br> <em>at a glance.</em></h1>
+<p>Turn a spare Android tablet into a wall dashboard. See the time, tasks and countdowns from across the room. Arrange it all from your browser.</p>
+<div class="actions"><a class="button" href="#preview">Explore Project ↓</a><a class="secondary" href="https://github.com/PranawKhandelwal/Stellar">View on GitHub ↗</a></div>
+</section>
+<section id="preview" aria-label="Application preview">
+<div class="switch" role="group" aria-label="Choose a screenshot">
+<button aria-pressed="true" data-img="overview">Home</button><button aria-pressed="false" data-img="layout">Layout editor</button><button aria-pressed="false" data-img="tasks">Tasks</button><button aria-pressed="false" data-img="study">Study timer</button>
+</div>
+<a class="screen" href="assets/screenshots/overview.webp" title="Open full-size screenshot"><img id="shot" src="assets/screenshots/overview.webp" width="1800" height="1162" fetchpriority="high" alt="Stellar Home with a preview of the tablet, a focus timer and upcoming events"></a>
+<p class="caption" aria-live="polite"><span id="label">Home · Check the tablet and switch profiles.</span> <span>Admin panel with sample data · Open image to zoom ↗</span></p>
+</section>
+<section id="features" class="wrap">
+<small>01 / Daily use</small><h2>One screen for the room.</h2>
+<p>Keep a study plan in sight at your desk or put a shared calendar in the kitchen. Leave your phone in your pocket when you just need to check what’s next.</p>
+<div class="cards">
+<article><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="M24 12v13l9 5"/></svg><h3>Read it at a distance</h3><p>Choose a flip clock, pin an event by name and count down to its deadline. Set a dimmer profile for evenings.</p></article>
+<article><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="35" rx="6"/><path d="M5 18h38M15 4v8M33 4v8M16 29l6 6 10-11"/></svg><h3>Plan the week</h3><p>Pick a calendar date to add a task or event. Check off tasks on the tablet and track habits by weekday.</p></article>
+<article><svg viewBox="0 0 48 48"><rect x="4" y="7" width="40" height="34" rx="5"/><path d="M22 7v34m0-17h22"/></svg><h3>Make space for focus</h3><p>Move and resize widgets for a study profile. Run a focus session, take a timed break and review minutes logged this week.</p></article>
+</div></section>
+<section class="band" id="inside"><div class="wrap split">
+<div><small>02 / Architecture</small><h2>The tablet runs the show.</h2><p>Once you’ve set the layout, unplug your computer. The dashboard keeps running locally, even without internet.</p></div>
+<div class="steps">
+<h3>Android tablet</h3><p>Kotlin and Jetpack Compose draw the dashboard. Room creates a local SQLite database on first launch. DataStore keeps private preferences separate.</p>
+<h3>Browser editor</h3><p>NanoHTTPD serves the HTML, CSS and JavaScript while Stellar is open. The editor checks for changes every three seconds. Reopen an edit if another screen saved first.</p>
+<h3>Optional Windows link</h3><p>A C# tray app and Node.js helper prefer authorized USB. On a trusted network, the helper can reconnect over Wi-Fi using the tablet certificate learned during pairing.</p>
+</div></div></section>
+<section id="setup" class="wrap split"><div><small>03 / Get started</small><h2>Bring your own tablet.</h2><p>You’ll need Android 9 or later, Android Studio, JDK 17 or 21 and Android SDK 35. Use a data cable for USB setup.</p><a class="button" href="https://github.com/PranawKhandelwal/Stellar#installation">Full setup guide ↗</a></div>
+<div class="guide">
+<h3>1. Build the app</h3><p>Clone the project, open it in Android Studio and let Gradle download dependencies. Choose your tablet and press Run, or build from a terminal.</p>
+<pre><code>git clone https://github.com/PranawKhandelwal/Stellar.git
+cd Stellar
+./gradlew assembleDebug testDebugUnitTest</code></pre>
+<p>On Windows use <code>gradlew.bat</code>. The APK appears in <code>app/build/outputs/apk/debug/</code>.</p>
+<h3>2. Set up the dashboard</h3><p>Create a password of 12–128 characters on first launch. Stellar sets up its own database and sample data. No environment file, database account or manual migration is required.</p>
+<h3>3. Connect your browser</h3><p>On Windows, install Node.js 22+, .NET Framework 4.8 and Android Platform-Tools. Enable USB debugging, authorize only a trusted PC and run the installer once in PowerShell.</p>
+<pre><code>.\windows\Install.ps1</code></pre>
+<p>Open <code>127.0.0.1:18080</code> over HTTP. A paired computer can edit without a password over USB. Keep Stellar visible on the tablet.</p>
+<details><summary>Wi-Fi, weather and privacy</summary><p>Hold the clock for three seconds to see connection options. Direct Wi-Fi uses unencrypted HTTP. Use it only on a trusted network and never forward the port. Weather is optional and sends the coordinates you choose to Open-Meteo.</p></details>
+<details><summary>Fork and contribute</summary><p>Fork Stellar on GitHub, clone your fork and create a branch. Run the unit tests above, check dashboard changes on a test device and submit a pull request describing what changed. Use sample data in screenshots.</p></details>
+</div></section>
+</main>
+<footer><a class="brand" href="#top"><img src="assets/star.svg" alt="" width="30" height="30">Stellar</a><span>Kotlin · Compose · Room</span><span>No license specified</span><a href="https://github.com/PranawKhandelwal/Stellar">GitHub ↗</a></footer>
+</body></html>

@@ -8,3 +8,15 @@ local.properties
 *.keystore
 dist/
 
+.env
+.env.*
+LOCAL_AI_INSTRUCTIONS.md
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.p12
+paired.json
+node_modules/
+.DS_Store
+Thumbs.db
