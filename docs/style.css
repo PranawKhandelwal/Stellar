@@ -91,3 +91,4 @@ h1{font-size:16vw}
 footer{display:grid}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none}}
+.more{font-size:14px;color:var(--violet);margin-top:16px}.more a:hover{text-decoration:underline}.actions{flex-wrap:wrap}@media(max-width:500px){.actions{flex-direction:column}.actions a{width:240px;font-size:15px}.more{font-size:12px}}

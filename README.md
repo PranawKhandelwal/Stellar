@@ -4,6 +4,10 @@ Turn an Android tablet into a wall clock, calendar and daily planner. Arrange wi
 
 [Live showcase](https://pranawkhandelwal.github.io/Stellar/) · [User guide](GUIDE.md) · [Installation](#installation) · [Contributing](#contributing)
 
+[![Download Android APK](docs/assets/android.svg)](https://github.com/PranawKhandelwal/Stellar/releases/download/v2.4.0/Stellar-2.4.0.apk) [![Download Windows companion ZIP](docs/assets/windows.svg)](https://github.com/PranawKhandelwal/Stellar/releases/download/v2.4.0/Stellar-Link-Windows-2.4.0.zip)
+
+[Stellar 2.4.0 release notes and checksums](https://github.com/PranawKhandelwal/Stellar/releases/tag/v2.4.0) · Android 9+ · Optional Windows companion
+
 ![Stellar Home with the tablet preview, focus controls and upcoming events](docs/assets/screenshots/overview.webp)
 
 *The screenshots show the bundled browser editor with sample data.*
@@ -22,6 +26,12 @@ Turn an Android tablet into a wall clock, calendar and daily planner. Arrange wi
 
 ## Installation
 
+**Install the release.** Download the APK on the tablet, open it and allow installation from that source if prompted. Open Stellar and set a password. For Windows, extract the entire companion ZIP and run the [USB setup](#windows-usb-and-automatic-wi-fi-fallback) from the extracted folder.
+
+**Switching from a debug APK?** Export your dashboard first. Android requires removing the differently signed build before installing this release. Uninstalling deletes local data. Restore from the export after setup.
+
+### Build from source instead
+
 Use Android Studio, JDK 17 or 21, Android SDK Platform 35 and Build Tools 34.0.0. Use a tablet or emulator running Android 9 (API 28) or later.
 
 ~~~sh
@@ -38,7 +48,7 @@ In Windows PowerShell use `.\gradlew.bat assembleDebug testDebugUnitTest`. Confi
 
 ### Windows USB and automatic Wi-Fi fallback
 
-Install Node.js 22+, .NET Framework 4.8 and Android Platform-Tools. Put Node and ADB on PATH. Enable USB debugging, connect one tablet with a data cable and authorize only a trusted computer. From the repository root in PowerShell run `.\windows\Install.ps1` once. It adds a tray app that starts at sign-in.
+Install Node.js 22+, .NET Framework 4.8 and Android Platform-Tools. Put Node and ADB on PATH. Enable USB debugging, connect one tablet with a data cable and authorize only a trusted computer. From the extracted ZIP folder or repository root in PowerShell run `.\windows\Install.ps1` once. It adds a tray app that starts at sign-in.
 
 Open [Stellar Link](http://127.0.0.1:18080/). Anyone using that PC can manage the dashboard over paired USB without entering the password. ADB itself grants broad access. Revoke authorization on computers you stop trusting. Enable Wi-Fi fallback on the tablet to continue through the same browser address when unplugged. Enter the password when prompted.
 

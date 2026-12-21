@@ -24,7 +24,8 @@
 <div class="kicker"><i></i> Stellar 2.4 · Android 9+</div>
 <h1>Your day,<br> <em>at a glance.</em></h1>
 <p>Turn a spare Android tablet into a wall dashboard. See the time, tasks and countdowns from across the room. Arrange it all from your browser.</p>
-<div class="actions"><a class="button" href="#preview">Explore Project ↓</a><a class="secondary" href="https://github.com/PranawKhandelwal/Stellar">View on GitHub ↗</a></div>
+<div class="actions"><a class="button" href="https://github.com/PranawKhandelwal/Stellar/releases/download/v2.4.0/Stellar-2.4.0.apk">↓ Download Android APK</a><a class="secondary" href="https://github.com/PranawKhandelwal/Stellar/releases/download/v2.4.0/Stellar-Link-Windows-2.4.0.zip">↓ Windows companion ZIP</a></div>
+<div class="more"><a href="#preview">Explore Project ↓</a> · <a href="https://github.com/PranawKhandelwal/Stellar/releases/tag/v2.4.0">Release notes &amp; checksums ↗</a></div>
 </section>
 <section id="preview" aria-label="Application preview">
 <div class="switch" role="group" aria-label="Choose a screenshot">
@@ -48,15 +49,16 @@
 <h3>Browser editor</h3><p>NanoHTTPD serves the HTML, CSS and JavaScript while Stellar is open. The editor checks for changes every three seconds. Reopen an edit if another screen saved first.</p>
 <h3>Optional Windows link</h3><p>A C# tray app and Node.js helper prefer authorized USB. On a trusted network, the helper can reconnect over Wi-Fi using the tablet certificate learned during pairing.</p>
 </div></div></section>
-<section id="setup" class="wrap split"><div><small>03 / Get started</small><h2>Bring your own tablet.</h2><p>You’ll need Android 9 or later, Android Studio, JDK 17 or 21 and Android SDK 35. Use a data cable for USB setup.</p><a class="button" href="https://github.com/PranawKhandelwal/Stellar#installation">Full setup guide ↗</a></div>
+<section id="setup" class="wrap split"><div><small>03 / Get started</small><h2>Bring your own tablet.</h2><p>Install the APK on Android 9 or later. The optional Windows companion connects your browser over a USB data cable.</p><a class="button" href="https://github.com/PranawKhandelwal/Stellar#installation">Full setup guide ↗</a></div>
 <div class="guide">
-<h3>1. Build the app</h3><p>Clone the project, open it in Android Studio and let Gradle download dependencies. Choose your tablet and press Run, or build from a terminal.</p>
+<h3>1. Install Stellar</h3><p>Open the downloaded APK on your tablet and allow installation from that source if prompted. Switching from a debug build? Export your dashboard before uninstalling it. Uninstalling deletes local data. Restore the export after setup.</p>
+<details><summary>Build from source instead</summary><p>Use Android Studio, JDK 17 or 21 and Android SDK 35.</p><p>Clone the project, open it in Android Studio and let Gradle download dependencies. Choose your tablet and press Run, or build from a terminal.</p>
 <pre><code>git clone https://github.com/PranawKhandelwal/Stellar.git
 cd Stellar
 ./gradlew assembleDebug testDebugUnitTest</code></pre>
-<p>On Windows use <code>gradlew.bat</code>. The APK appears in <code>app/build/outputs/apk/debug/</code>.</p>
+<p>On Windows use <code>gradlew.bat</code>. The APK appears in <code>app/build/outputs/apk/debug/</code>.</p></details>
 <h3>2. Set up the dashboard</h3><p>Create a password of 12–128 characters on first launch. Stellar sets up its own database and sample data. No environment file, database account or manual migration is required.</p>
-<h3>3. Connect your browser</h3><p>On Windows, install Node.js 22+, .NET Framework 4.8 and Android Platform-Tools. Enable USB debugging, authorize only a trusted PC and run the installer once in PowerShell.</p>
+<h3>3. Connect your browser</h3><p>On 64-bit Windows, extract the companion ZIP and install Node.js 22+, .NET Framework 4.8 and Android Platform-Tools. Enable USB debugging, authorize only a trusted PC and run the installer once in PowerShell from the extracted folder.</p>
 <pre><code>.\windows\Install.ps1</code></pre>
 <p>Open <code>127.0.0.1:18080</code> over HTTP. A paired computer can edit without a password over USB. Keep Stellar visible on the tablet.</p>
 <details><summary>Wi-Fi, weather and privacy</summary><p>Hold the clock for three seconds to see connection options. Direct Wi-Fi uses unencrypted HTTP. Use it only on a trusted network and never forward the port. Weather is optional and sends the coordinates you choose to Open-Meteo.</p></details>
