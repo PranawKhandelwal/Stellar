@@ -2,7 +2,7 @@
 
 Turn an Android tablet into a wall clock, calendar and daily planner. Arrange widgets in a browser, then unplug the computer. The tablet keeps the schedule and renders the dashboard.
 
-[User guide](GUIDE.md) · [Installation](#installation) · [Contributing](#contributing)
+[Live showcase](https://pranawkhandelwal.github.io/Stellar/) · [User guide](GUIDE.md) · [Installation](#installation) · [Contributing](#contributing)
 
 ![Stellar Home with the tablet preview, focus controls and upcoming events](docs/assets/screenshots/overview.webp)
 
